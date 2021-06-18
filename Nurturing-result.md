@@ -6,6 +6,7 @@ This page contains result of job `nurturing` to do algrithom improvement analyze
 
 | date       | character | support cards       | final score |  race   | fans | note                   |
 | ---------- | :-------: | ------------------- | ----------: | :-----: | ---: | ---------------------- |
+| 2021-06-18 | 黄金船    | 4 速 2 耐 |8876|20/24|480K|手动学技能|
 | 2021-06-18 | 東海帝王  | 2 速 2 體 1 力 1 友  |       9858 | 18 / 19 | 469K | 全自動，自訂RACE SCORE  |
 | 2021-06-18 |  大和赤骥 |       4 速 2 力       |       8068 | 19 / 25 | 324K | 历代评价点第一，手动学技能 |
 | 2021-06-18 | 東海帝王  | 2 速 2 體 1 力 1 友  |      10279  | 12 / 16 | 329K | 全自動，自訂RACE SCORE  |
