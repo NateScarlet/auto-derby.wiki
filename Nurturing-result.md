@@ -6,6 +6,7 @@ This page contains result of job `nurturing` to do algrithom improvement analyze
 
 | date       | character | support cards       | final score |  race   | fans | note                       |
 | ---------- | :-------: | ------------------- | ----------: | :-----: | ---: | -------------------------- |
+| 2021-06-23 | 好歌剧| 3 速 1 智 1 力 1 体      |        10000 | 18 / 22 | 445K | adb 后台全自动          |
 | 2021-06-22 |    皇帝    | 3 體 2 力 1 速      |        9953 | 18 / 23 | 504K | 手動學技能，[插件](https://github.com/Small-Ku/auto-derby/blob/de62747f10358814f6386f8f077b1af7249bac5c/plugins/symboli_rudolf.py)            |
 | 2021-06-21 | 美浦波旁  | 3 速 1 智 2 体      |        9500 | 14 / 21 | 359K | 全自动，芝 S 长 S          |
 | 2021-06-21 | 東海帝王  | 2 速 2 體 1 力 1 友 |       10333 | 14 / 16 | 343K | 全自動，commit 7693f       |
