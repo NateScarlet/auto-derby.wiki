@@ -37,4 +37,5 @@ This page contains result of job `nurturing` to do algrithom improvement analyze
 
 <a name="1">1</a>: Target training levels
 
+[2020-06-22-plugin]: https://github.com/Small-Ku/auto-derby/blob/de62747f10358814f6386f8f077b1af7249bac5c/plugins/symboli_rudolf.py
 
