@@ -4,7 +4,7 @@
 
 This page contains result of job `nurturing` to do algrithom improvement analyze, you can post your result here. All language is welcome.
 
-| date       | character | support cards       | TRL<sup>[1](#1)</sup> | final score |  race   | fans | note                                  |
+| date       | character | support cards       | TRL<sup>[1](#1)</sup> | score |  race   | fans | note                                  |
 | ---------- | :-------: | ------------------- | --------------------- | ----------: | :-----: | ---: | ------------------------------------- |
 | 2021-06-25 |  好歌剧   | 3 速 1 智 1 力 1 体 | 5,3,3,0,              |       10600 | 17 / 17 | 436K | 全自动，历代 1 位                     |
 | 2021-06-25 |  好歌剧   | 3 速 1 智 1 力 1 体 |                       |        9900 | 14 / 20 | 350K | 手动加点                              |
