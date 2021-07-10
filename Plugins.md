@@ -8,4 +8,4 @@ You can ask plugin implementation question in our [chat room](https://gitter.im/
 
 如果有插件想分享可以添加连接到这里
 
-If you have a plugin share you can add a link to it here.
+If you have a plugin to share you can add a link to it here.
