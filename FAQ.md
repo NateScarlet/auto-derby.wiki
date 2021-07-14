@@ -20,6 +20,24 @@
 
 赛程通过使用 [插件] 实现，参考 example_custom_race_score 插件。
 
+## 如何更新版本
+
+### 通过 git 克隆的项目 
+
+1. `git pull`
+
+2. 解决冲突，通常应该在 ocr_labels.json 里
+
+3. 使用新版本
+
+### 直接下载的项目
+
+1.重新下载新版本
+
+2.复制配置文件到新版本中 （ocr_labels.json, single_mode_choices.json）
+
+3.使用新版本
+
 ## ModuleNotFoundError: No module named 'xxx'
 
 [安装依赖](https://github.com/NateScarlet/auto-derby#%E5%AE%89%E8%A3%85%E4%BE%9D%E8%B5%96)
