@@ -6,6 +6,46 @@
 
 You can ask plugin implementation question in our [chat room](https://gitter.im/auto-derby/community)
 
+## 内置插件 Built-in plugins
+
+### example_custom_context
+
+自定义单人模式上下文示例，通过覆盖 `next_turn` 每回合执行自定义逻辑。
+
+### example_custom_race_score
+
+自定义单人模式比赛示例，通过覆盖 `score` 更改比赛评分。
+
+### example_custom_training_core
+
+自定义单人模式训练示例，通过覆盖 `score` 更改训练评分。
+
+### hello_world
+
+最简单的打印 Hello world 插件实现。
+
+### limited_sale_buy_everything
+
+限时商店购买所有可购买物品
+
+### limited_sale_buy_first_3
+
+限时商店购买前三个可购买物品
+
+### prefer_g1
+
+更倾向于 G1 比赛，重复多次会增强效果。
+
+### umapyoi
+
+URA 决胜结束后播放 live
+
+### use_legacy_screenshot
+
+使用旧版截图，性能较低。
+
+截屏出错时可尝试使用。
+
 ## 插件分享 Plugin share
 
 如果有插件想分享可以添加连接到这里
