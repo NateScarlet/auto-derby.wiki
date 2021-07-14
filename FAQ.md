@@ -10,9 +10,15 @@
 - 第一次遇到的事件需要人工选择
 - 预测名次低于设定值，暂停等待学技能
 
-## 我想自定义训练/赛程
+## 如何自定义训练
 
-通过使用 [插件](./Plugins) 实现
+训练可以通过指定目标训练级别（Target training level）来在训练级别未达到期望值时额外加分。
+
+也可通过 [插件] 实现任意的自定义逻辑。
+
+## 如何自定义赛程
+
+赛程通过使用 [插件] 实现，参考 example_custom_race_score 插件。
 
 ## ModuleNotFoundError: No module named 'xxx'
 
@@ -31,3 +37,4 @@
 参见 [问题反馈](https://github.com/NateScarlet/auto-derby#%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88)
 
 
+[插件]: https://github.com/NateScarlet/auto-derby/wiki/Plugins
