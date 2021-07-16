@@ -32,13 +32,19 @@ You can ask plugin implementation question in our [chat room](https://gitter.im/
 
 限时商店购买前三个可购买物品
 
-### prefer_g1
+### more_g1
 
 更倾向于 G1 比赛，重复多次会增强效果。
 
 ### umapyoi
 
 URA 决胜结束后播放 live
+
+### auto_crane
+
+自动抓娃娃
+
+现在基本无法抓到，需要继续调整长按时间
 
 ### use_legacy_screenshot
 
