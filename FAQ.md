@@ -24,11 +24,13 @@
 
 ### 通过 git 克隆的项目 
 
-1. `git pull`
+1. `git commit` 提交你的更改
 
-2. 解决冲突，通常应该在 ocr_labels.json 里
+2. `git pull`
 
-3. 使用新版本
+3. 解决冲突，通常应该在 ocr_labels.json 里
+
+4. 使用新版本
 
 ### 直接下载的项目
 
