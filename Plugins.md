@@ -42,9 +42,23 @@ URA 决胜结束后播放 live
 
 ### auto_crane
 
-自动抓娃娃
+自动抓娃娃，实战曾经 3 次均命中
 
-现在基本无法抓到，需要继续调整长按时间
+### no_event_prompt
+
+未见过的事件不请求人工处理自动选择第一项
+
+### no_ocr_prompt
+
+文本识别匹配度较低时不请求人工处理而是自动使用匹配度最高的字
+
+### afk
+
+无人值守模式
+
+比赛前不暂停 + auto_crane + no_event_prompt + no_ocr_prompt
+
+
 
 ### use_legacy_screenshot
 
