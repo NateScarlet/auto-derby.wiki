@@ -36,7 +36,7 @@
 
 1.重新下载新版本
 
-2.复制配置文件到新版本中 （ocr_labels.json, single_mode_choices.json）
+2.复制配置文件到新版本中 （ocr_labels.csv, single_mode_choices.csv）
 
 3.使用新版本
 
