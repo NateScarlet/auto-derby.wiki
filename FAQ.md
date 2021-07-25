@@ -28,7 +28,7 @@
 
 2. `git pull`
 
-3. 解决冲突，通常应该在 ocr_labels.json 里
+3. 解决冲突，通常应该在 ocr_labels.csv 里
 
 4. 使用新版本
 
