@@ -16,7 +16,7 @@ You can ask plugin implementation question in our [chat room](https://gitter.im/
 
 自定义单人模式比赛示例，通过覆盖 `score` 更改比赛评分。
 
-### example_custom_training_core
+### example_custom_training_score
 
 自定义单人模式训练示例，通过覆盖 `score` 更改训练评分。
 
