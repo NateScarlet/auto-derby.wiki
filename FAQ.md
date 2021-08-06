@@ -10,6 +10,10 @@
 - 第一次遇到的事件需要人工选择
 - 预测名次低于设定值，暂停等待学技能
 
+## 笔记本屏幕分辨率不够
+
+见 [#123](https://github.com/NateScarlet/auto-derby/discussions/123)
+
 ## 如何自定义训练
 
 训练可以通过指定目标训练级别（Target training level）来在训练级别未达到期望值时额外加分。
@@ -46,7 +50,7 @@
 
 ## ValueError: ('find_by_race_details_image: no race match spec: xxx )
 
-[#102](https://github.com/NateScarlet/auto-derby/issues/102)
+见 [#102](https://github.com/NateScarlet/auto-derby/issues/102)
 
 ## 其他问题
 
