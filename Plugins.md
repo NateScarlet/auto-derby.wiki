@@ -1,10 +1,10 @@
 # 插件
 
-参考 [plugins/](https://github.com/NateScarlet/auto-derby/tree/master/plugins) 文件夹下的已有插件实现插件，要求基本的 Python 能力。[python 官方中文教程](https://docs.python.org/zh-cn/3/tutorial/index.html)
+## 插件生成器 Plugin generator
 
-插件实现问题可以到 [聊天室](https://gitter.im/auto-derby/community) 问
+Use [online plugin generator](https://natescarlet.github.io/auto-derby-plugin-generator/) to generate plugin for custom race schedule.
 
-You can ask plugin implementation question in our [chat room](https://gitter.im/auto-derby/community)
+可用 [在线插件生成器](https://natescarlet.github.io/auto-derby-plugin-generator/) 生成自定义赛程插件。
 
 ## 内置插件 Built-in plugins
 
@@ -58,13 +58,19 @@ URA 决胜结束后播放 live
 
 比赛前不暂停 + auto_crane + no_event_prompt + no_ocr_prompt
 
-
-
 ### use_legacy_screenshot
 
 使用旧版截图，性能较低。
 
 截屏出错时可尝试使用。
+
+## 自定义插件 Custom plugin
+
+参考 [plugins/](https://github.com/NateScarlet/auto-derby/tree/master/plugins) 文件夹下的已有插件实现插件，要求基本的 Python 能力。[python 官方中文教程](https://docs.python.org/zh-cn/3/tutorial/index.html)
+
+插件实现问题可以到 [聊天室](https://gitter.im/auto-derby/community) 问
+
+You can ask plugin implementation question in our [chat room](https://gitter.im/auto-derby/community)
 
 ## 插件分享 Plugin share
 
