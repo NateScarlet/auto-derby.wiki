@@ -6,6 +6,7 @@ This page contains result of job `nurturing` to do algrithom improvement analyze
 
 | version    | character  | support cards       | TRL<sup>[1](#1)</sup> | score |  race   | fans | note                                  |
 | ---------- | :--------: | ------------------- | --------------------- | ----: | :-----: | ---: | ------------------------------------- |
+| 1.3.0      |  樱花进王  | 3 速 3 力            | 4,,4,0,               | 9134  | 19/19   | 214K | afk                                   |
 | 1.3.0      |  樱花进王  | 3 速 3 力            | 4,,4,0,               | 9776  | 22/22   | 254K | afk                                   |
 | 1.3.0      |  樱花进王  | 3 速 3 力            | 4,,4,0,               | 9645  | 27/27   | 320K | afk                                   |
 | 1.3.0      |  樱花进王  | 2 速 4 力            | 4,0,4,0,              | 10557 | 19/19   | 255K | more_g1，afk                            |
