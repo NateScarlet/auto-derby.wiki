@@ -5,7 +5,7 @@
 This page contains result of job `nurturing` to do algrithom improvement analyze, you can post your result here. All language is welcome.
 
 | version    | character  | support cards       | TRL<sup>[1](#1)</sup> | score |  race   | fans | note                                  |
-| ---------- | :--------: | ------------------- | --------------------- | ----: | :-----: | ---: | ------------------------------------- |
+| 1.3.0      |  東海帝王  | 2 速 2 力 1 耐 1 友  | 5,3,3,0,              | 10975 | 20/22   | 409k |  自动，手动加技能                       |
 | 1.3.0      |  樱花进王  | 2 速 4 力            | 4,,4,0,               | 9055  | 19/23   | 225K | afk, 自定义插件加 G1 G2 权重            |
 | 1.3.0      |  樱花进王  | 2 速 4 力            | 4,,3,0,               | 9560  | 22/24   | 263K | afk, 自定义插件加 G1 G2 权重            |
 | 1.3.0      |  樱花进王  | 3 速 3 力            | 4,,4,0,               | 9134  | 19/19   | 214K | afk                                   |
