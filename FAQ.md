@@ -16,6 +16,8 @@
 - 第一次遇到的事件需要人工选择
 - 预测名次低于设定值，暂停等待学技能
 
+未取胜过的比赛需要人工处理 [#65](https://github.com/NateScarlet/auto-derby/issues/65)
+
 ## 笔记本屏幕分辨率不够
 
 见 [#123](https://github.com/NateScarlet/auto-derby/discussions/123)
