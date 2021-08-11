@@ -6,6 +6,7 @@ This page contains result of job `nurturing` to do algrithom improvement analyze
 
 | version    | character  | support cards       | TRL<sup>[1](#1)</sup> | score |  race   | fans | note                                  |
 | ---------- | :--------: | ------------------- | --------------------- | ----: | :-----: | ---: | ------------------------------------- |
+| 1.3.0      |  醒目飞鹰  | 3 速 2 力 1 耐      | 5,2,3,0,              | 10063 |  17/19  | 221K | example_smart_falcon,afk             |
 | 1.3.0      |  醒目飞鹰  | 3 速 2 力 1 耐      | 5,2,3,0,              | 10520 |  19/20  | 232K | example_smart_falcon 初见             |
 | 1.3.0      |   草上飞   | 3 速 1 智 1 力 1 耐 | 5,3,3,0,              |  9284 |  13/14  | 314k | 手动加技能                            |
 | 1.3.0      |   特别周   | 2 速 2 力 1 耐 1 友 | 4,3,4,0,              |  9938 |  12/20  | 292k | 手动加技能                            |
