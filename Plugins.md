@@ -2,9 +2,9 @@
 
 ## 插件生成器 Plugin generator
 
-Use [online plugin generator](https://natescarlet.github.io/auto-derby-plugin-generator/) to generate plugin for custom race schedule.
+Use [online plugin generator][plugin generator] to generate plugin for custom race schedule.
 
-可用 [在线插件生成器](https://natescarlet.github.io/auto-derby-plugin-generator/) 生成自定义赛程插件。
+可用 [在线插件生成器][plugin generator] 生成自定义赛程插件。
 
 ## 内置插件 Built-in plugins
 
@@ -20,6 +20,12 @@ Use [online plugin generator](https://natescarlet.github.io/auto-derby-plugin-ge
 
 自定义单人模式训练示例，通过覆盖 `score` 更改训练评分。
 
+### example_smart_falcon
+
+完成醒目飞鹰育成目标的插件示例。
+
+使用 [插件生成器][plugin generator] 生成
+
 ### hello_world
 
 最简单的打印 Hello world 插件实现。
@@ -31,6 +37,10 @@ Use [online plugin generator](https://natescarlet.github.io/auto-derby-plugin-ge
 ### limited_sale_buy_first_3
 
 限时商店购买前三个可购买物品
+
+### limited_sale_close
+
+遇到限时商店直接关闭
 
 ### more_g1
 
@@ -77,3 +87,5 @@ You can ask plugin implementation question in our [chat room](https://gitter.im/
 如果有插件想分享可以添加连接到这里
 
 If you have a plugin to share you can add a link to it here.
+
+[plugin generator]: https://natescarlet.github.io/auto-derby-plugin-generator/
