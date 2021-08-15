@@ -1,6 +1,6 @@
 # 插件
 
-在 plugins 文件夹下的 .py 文件会自动加载，启动器上填写插件名称即可使用。
+在 [plugins/] 文件夹下的 .py 文件会自动加载，启动器上填写插件名称即可使用。
 
 插件名称通常为插件文件名不带后缀名。
 
@@ -82,7 +82,7 @@ URA 决胜结束后播放 live
 
 ## 自定义插件 Custom plugin
 
-参考 [plugins/](https://github.com/NateScarlet/auto-derby/tree/master/plugins) 文件夹下的已有插件实现插件，要求基本的 Python 能力。[python 官方中文教程](https://docs.python.org/zh-cn/3/tutorial/index.html)
+参考 [plugins/] 文件夹下的已有插件实现插件，要求基本的 Python 能力。[python 官方中文教程](https://docs.python.org/zh-cn/3/tutorial/index.html)
 
 插件实现问题可以到 [聊天室](https://gitter.im/auto-derby/community) 问
 
@@ -94,4 +94,5 @@ You can ask plugin implementation question in our [chat room](https://gitter.im/
 
 If you have a plugin to share you can add a link to it here.
 
+[plugins/]: https://github.com/NateScarlet/auto-derby/tree/master/plugins
 [plugin generator]: https://natescarlet.github.io/auto-derby-plugin-generator/
