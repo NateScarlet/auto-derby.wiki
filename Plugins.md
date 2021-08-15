@@ -1,5 +1,11 @@
 # 插件
 
+在 plugins 文件夹下的 .py 文件会自动加载，启动器上填写插件名称即可使用。
+
+插件名称通常为插件文件名不带后缀名。
+
+多个插件用 `,` 分隔，从左到右按顺序执行。如果多一个插件修改同一项配置，将以后执行的插件为准。
+
 ## 插件生成器 Plugin generator
 
 Use [online plugin generator][plugin generator] to generate plugin for custom race schedule.
