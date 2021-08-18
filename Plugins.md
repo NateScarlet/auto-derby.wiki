@@ -94,7 +94,7 @@ You can ask plugin implementation question in our [chat room](https://gitter.im/
 
 If you have a plugin to share you can add a link to it here.
 
-#### 讓訓練失敗率高於不會點失敗率高於20%
+#### 不會點失敗率高於20%的訓練插件
  
 https://drive.google.com/file/d/1d8wis0ylMz60c5fRa1jEFPnmOL2vHnZC/view?usp=sharing
 
