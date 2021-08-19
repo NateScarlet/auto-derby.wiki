@@ -22,7 +22,7 @@
 
 启动器需要 Powershell 版本大于 3 。
 
-Win7 自带 Powershell 版本是 2, 需要[手动更新](https://www.microsoft.com/en-us/download/details.aspx?id=54616)。
+Win7 自带 Powershell 版本是 2 <sup>[1](#1)</sup>, 需要[手动更新](https://aka.ms/wmf5download)。
 
 另外在 1.4.2 版本从 Win7 截图会是黑屏，需要使用 use_legacy_screenshot 插件。
 
@@ -78,5 +78,6 @@ Win7 自带 Powershell 版本是 2, 需要[手动更新](https://www.microsoft.c
 
 参见 [问题反馈](https://github.com/NateScarlet/auto-derby#%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88)
 
+<a name="1">1</a>: https://docs.microsoft.com/en-us/powershell/scripting/windows-powershell/install/windows-powershell-system-requirements?view=powershell-7.1
 
 [插件]: https://github.com/NateScarlet/auto-derby/wiki/Plugins
