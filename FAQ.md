@@ -8,6 +8,16 @@
 
 所有工作都要求用户人工切换至对应界面，脚本不负责进对应模式和育成选卡。
 
+## Win7 启动器无法启动
+
+启动器需要 Powershell 版本大于 3 。
+
+Win7 自带 Powershell 版本是 2, 需要[手动更新](https://www.microsoft.com/en-us/download/details.aspx?id=54616)。
+
+另外在 1.4.2 版本从 Win7 截图会是黑屏，需要使用 use_legacy_screenshot 插件。
+
+见 [#145](https://github.com/NateScarlet/auto-derby/issues/145) [#154](https://github.com/NateScarlet/auto-derby/issues/154)
+
 ## 脚本停住了
 
 检查终端是否在等待用户操作，以下情况会请求人工处理：
