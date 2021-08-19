@@ -20,7 +20,7 @@
 
 ## Win7 启动器无法启动
 
-启动器需要 Powershell 版本大于 3 。
+启动器需要 Powershell 版本 3 或以上。
 
 Win7 自带 Powershell 版本是 2 <sup>[1](#1)</sup>, 需要[手动更新](https://aka.ms/wmf5download)。
 
