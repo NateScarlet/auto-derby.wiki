@@ -44,7 +44,7 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 限时商店购买前三个可购买物品
 
-### limited_sale_close
+### limited_sale_ignore
 
 遇到限时商店直接关闭
 
