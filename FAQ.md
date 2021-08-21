@@ -24,7 +24,7 @@
 
 Win7 自带 Powershell 版本是 2 <sup>[1](#1)</sup>, 需要[手动更新](https://aka.ms/wmf5download)。
 
-另外在 1.4.2 版本从 Win7 截图会是黑屏，需要使用 use_legacy_screenshot 插件。
+另外 1.5.0 前的版本 Win7 需要使用 use_legacy_screenshot 插件，否则截图会是黑屏。
 
 见 [#145](https://github.com/NateScarlet/auto-derby/issues/145) [#154](https://github.com/NateScarlet/auto-derby/issues/154)
 
