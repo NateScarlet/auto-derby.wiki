@@ -4,8 +4,12 @@
 
 This page contains result of job `nurturing` to do algrithom improvement analyze, you can post your result here. All language is welcome.
 
+粘贴到 [issue] 编辑框来上传图片。
+Upload image by paste to [issue] textbox.
+
 | version    | character  | support cards       | TRL<sup>[1](#1)</sup> | score |  race   | fans | note                                  |
 | ---------- | :--------: | ------------------- | --------------------- | ----: | :-----: | ---: | ------------------------------------- |
+| 1.5.0      |  ![目白赖恩](https://user-images.githubusercontent.com/21083014/130314333-8ec8fab0-1d52-4579-b8f6-25e056c49a77.png)  | ![2 速 2 力 1 智 1 友](https://user-images.githubusercontent.com/21083014/130314448-643db129-8286-45d9-9eaf-8fa31c015811.png)     | 3,2,5,0,              | 10664 |  15/16  | 348K | afk             |
 | 1.3.0      |  醒目飞鹰  | 3 速 2 力 1 耐      | 5,2,3,0,              | 10063 |  17/19  | 221K | example_smart_falcon,afk             |
 | 1.3.0      |  醒目飞鹰  | 3 速 2 力 1 耐      | 5,2,3,0,              | 10520 |  19/20  | 232K | example_smart_falcon 初见             |
 | 1.3.0      |   草上飞   | 3 速 1 智 1 力 1 耐 | 5,3,3,0,              |  9284 |  13/14  | 314k | 手动加技能                            |
@@ -100,4 +104,4 @@ This page contains result of job `nurturing` to do algrithom improvement analyze
 <a name="1">1</a>: Target training levels
 
 [2020-06-22-plugin]: https://github.com/Small-Ku/auto-derby/blob/de62747f10358814f6386f8f077b1af7249bac5c/plugins/symboli_rudolf.py
-
+[issue]: https://github.com/NateScarlet/auto-derby/issues/new
