@@ -5,7 +5,7 @@
 This page contains result of job `nurturing` to do algrithom improvement analyze, you can post your result here. All language is welcome.
 
 粘贴到 [issue] 编辑框来上传图片。
-Upload image by paste to [issue] textbox.
+Upload image by paste to [issue] text box.
 
 | version    | character  | support cards       | TRL<sup>[1](#1)</sup> | score |  race   | fans | note                                  |
 | ---------- | :--------: | ------------------- | --------------------- | ----: | :-----: | ---: | ------------------------------------- |
