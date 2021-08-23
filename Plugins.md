@@ -46,7 +46,7 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 ### limited_sale_ignore
 
-遇到限时商店直接关闭
+遇到限时商店提醒时直接关闭
 
 ### more_g1
 
