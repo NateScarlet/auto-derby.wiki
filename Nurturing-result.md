@@ -41,7 +41,7 @@ Upload image by paste to [issue] text box, then add it at then end of this file.
 | 1.2.2      |   樱花进王    | 2 速 4 力           | 4,0,4,0,2             | 10262 |  19/19  | 252K | more_g1，全自动                       |
 | 1.2.2      |   丸善斯基    | 2 速 1 智 1 力 2 体 | 6,5,2,0,0             | 10330 |  31/33  | 926K | afk,自定义赛程                        |
 | 1.2.2      |   丸善斯基    | 1 速 2 智 3 体      | 6,5,0,0,1             | 10300 |  28/33  | 861K | afk,自定义赛程                        |
-| 1.2.0      |   胜利奖券    | 3 速 2 力 1 体      | 5,,3,0,               | 10200 |  12/14  | 302K | more_g1,afk                           |
+| 1.2.0      |   胜利奖券    | ![3速2力1体-1]      | 5,,3,0,               | 10200 |  12/14  | 302K | more_g1,afk                           |
 | 2021-07-12 |    草上飞     | 3 速 1 智 1 力 1 体 | 5,2,3,0,              | 10000 |  15/18  | 366K | 全自动刷活动分                        |
 | 2021-07-10 |  超级大海湾   | 4 速 2 体           | 5,3,3,0,              |  7953 |  13/14  | 255K | 自动，手动加技能                      |
 | 2021-07-10 |    草上飞     | 3 速 1 智 1 力 1 体 | 5,3,3,0,              | 10300 | 16 / 19 | 363K | 手动加点一次 历代 1 位                |
@@ -110,3 +110,5 @@ Upload image by paste to [issue] text box, then add it at then end of this file.
 [3速2力1耐-1]: https://user-images.githubusercontent.com/21083014/130314499-f3e5c0aa-7a52-472b-858a-2cd71e04bad0.png
 [目白赖恩-1]: https://user-images.githubusercontent.com/21083014/130314333-8ec8fab0-1d52-4579-b8f6-25e056c49a77.png
 [2速2力1智1友-1]: https://user-images.githubusercontent.com/21083014/130314448-643db129-8286-45d9-9eaf-8fa31c015811.png
+[3速2力1体-1]: https://user-images.githubusercontent.com/21083014/130448611-2dfae8a5-5671-4416-8eb7-f9e7dd07c74b.png
+
