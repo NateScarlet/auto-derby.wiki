@@ -26,6 +26,10 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 自定义单人模式训练示例，通过覆盖 `score` 更改训练评分。
 
+### example_custom_training_partner_score
+
+自定义单人模式训练伙伴示例，通过覆盖 `score` 更改伙伴评分。
+
 ### example_smart_falcon
 
 完成醒目飞鹰育成目标的插件示例。
