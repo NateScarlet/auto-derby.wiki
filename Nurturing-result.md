@@ -10,6 +10,7 @@ Upload image by paste to [issue] text box, then add it at then end of this file.
 
 | version    |   character   | support cards       | TRL<sup>[1](#1)</sup> | score |  race   | fans | note                                  |
 | ---------- | :-----------: | ------------------- | --------------------- | ----: | :-----: | ---: | ------------------------------------- |
+| [1.5.0-39] | ![丸善斯基-1] | ![4速1智1友-1]      | 5,4,1,0,              | 11076 |  19/21  | 285K | afk,SSR 駿川たづな                    |
 | 1.5.0      | ![目白赖恩-1] | ![2速2力1智1友-1]   | 3,2,5,0,              | 10664 |  15/16  | 348K | afk                                   |
 | 1.3.0      | ![醒目飞鹰-1] | ![3速2力1耐-1]      | 5,2,3,0,              | 10063 |  17/19  | 221K | example_smart_falcon,afk              |
 | 1.3.0      | ![醒目飞鹰-1] | ![3速2力1耐-1]      | 5,2,3,0,              | 10520 |  19/20  | 232K | example_smart_falcon 初见             |
@@ -112,3 +113,6 @@ Upload image by paste to [issue] text box, then add it at then end of this file.
 [2速2力1智1友-1]: https://user-images.githubusercontent.com/21083014/130314448-643db129-8286-45d9-9eaf-8fa31c015811.png
 [3速2力1体-1]: https://user-images.githubusercontent.com/21083014/130448611-2dfae8a5-5671-4416-8eb7-f9e7dd07c74b.png
 
+[1.5.0-39]: https://github.com/NateScarlet/auto-derby/tree/09c746b9350b1d815916e1d29fc6fe714cd7cb10
+[丸善斯基-1]: https://user-images.githubusercontent.com/21083014/130494302-ea2ebd68-b97f-4539-989d-8cc1c9156e36.png
+[4速1智1友-1]: https://user-images.githubusercontent.com/21083014/130494408-aebfe947-831b-43ab-958b-ad8ba4bcadb6.png
