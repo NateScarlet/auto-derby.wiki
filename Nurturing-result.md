@@ -6,7 +6,7 @@ This page contains result of job `nurturing` to do algorithm improvement analyze
 
 粘贴到 [issue] 编辑框来上传图片，然后加在此文件尾部。
 
-Upload image by paste to [issue] text box, then add it at then end of this file.
+Upload image by paste to [issue] text box, then add it at end of this file.
 
 | version    |   character   | support cards       | TRL<sup>[1](#1)</sup> | score |  race   | fans | note                                  |
 | ---------- | :-----------: | ------------------- | --------------------- | ----: | :-----: | ---: | ------------------------------------- |
