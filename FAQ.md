@@ -44,23 +44,7 @@ Win7 自带 Powershell 版本是 2 <sup>[1](#1)</sup>, 需要[手动更新](http
 
 ## 如何更新版本
 
-### 通过 git 克隆的项目 
-
-1. `git commit` 提交你的更改
-
-2. `git pull`
-
-3. 解决冲突，通常应该在 ocr_labels.csv 里
-
-4. 使用新版本
-
-### 直接下载的项目
-
-1.重新下载新版本
-
-2.复制配置文件到新版本中 （ocr_labels.csv, single_mode_choices.csv）
-
-3.使用新版本
+[更新版本](https://github.com/NateScarlet/auto-derby#%E6%9B%B4%E6%96%B0%E7%89%88%E6%9C%AC)
 
 ## ModuleNotFoundError: No module named 'xxx'
 
