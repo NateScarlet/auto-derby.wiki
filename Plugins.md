@@ -14,6 +14,19 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 ## 内置插件 Built-in plugins
 
+### afk
+
+| :exclamation:  可能导致文本识别出错   |
+|-----------------------------------------|
+
+无人值守模式
+
+比赛前不暂停 + auto_crane + no_event_prompt + no_ocr_prompt
+
+### auto_crane
+
+自动抓娃娃，实战曾经 3 次均命中
+
 ### example_custom_context
 
 自定义单人模式上下文示例，通过覆盖 `next_turn` 每回合执行自定义逻辑。
@@ -22,13 +35,19 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 自定义单人模式比赛示例，通过覆盖 `score` 更改比赛评分。
 
+### example_custom_training_partner_score
+
+自定义单人模式训练伙伴示例，通过覆盖 `score` 更改伙伴评分。
+
 ### example_custom_training_score
 
 自定义单人模式训练示例，通过覆盖 `score` 更改训练评分。
 
-### example_custom_training_partner_score
+### example_power_level5
 
-自定义单人模式训练伙伴示例，通过覆盖 `score` 更改伙伴评分。
+尽量把力量训练升到 5 级
+
+用于拿称号 `努力の天才`
 
 ### example_smart_falcon
 
@@ -56,13 +75,6 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 更倾向于 G1 比赛，重复多次会增强效果。
 
-### umapyoi
-
-URA 决胜结束后播放 live
-
-### auto_crane
-
-自动抓娃娃，实战曾经 3 次均命中
 
 ### no_event_prompt
 
@@ -75,15 +87,21 @@ URA 决胜结束后播放 live
 
 文本识别匹配度较低时不请求人工处理而是自动使用匹配度最高的字
 
+### pause_before_command
 
-### afk
+在执行每个命令之前暂停，可用于调试评分。
 
-| :exclamation:  可能导致文本识别出错   |
-|-----------------------------------------|
+### pause_before_race_continue
 
-无人值守模式
+在比赛失败消耗闹钟继续比赛前暂停
 
-比赛前不暂停 + auto_crane + no_event_prompt + no_ocr_prompt
+### SSR駿川たづな
+
+将友人卡假设为绿帽进行更精准的评分
+
+### umapyoi
+
+URA 决胜结束后播放 live
 
 ### use_legacy_screenshot
 
