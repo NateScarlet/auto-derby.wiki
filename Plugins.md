@@ -45,7 +45,7 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 ### example_power_level5
 
-尽量把力量训练升到 5 级
+尽量把力量训练升到 5 级的插件示例。
 
 用于拿称号 `努力の天才`
 
