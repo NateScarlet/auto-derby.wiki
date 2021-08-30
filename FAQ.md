@@ -54,6 +54,14 @@ Win7 自带 Powershell 版本是 2 <sup>[1](#1)</sup>, 需要[手动更新](http
 
 见 [#102](https://github.com/NateScarlet/auto-derby/issues/102)
 
+## PermissionError: DMMClient: require admin permission
+
+命令行配合 DMM 客户端使用需要命令行是管理员权限运行的。推荐使用启动器 (launcher.cmd)，会自动请求管理员权限。
+
+DMM 会用管理员权限运行游戏，而 Windows 不允许低权限的程序操作高权限的程序。
+
+见 [#119](https://github.com/NateScarlet/auto-derby/issues/119) [#173](https://github.com/NateScarlet/auto-derby/issues/173)
+
 ## 其他问题
 
 在 issue 中搜索看是否为已知问题（尝试以错误信息作为关键词）
