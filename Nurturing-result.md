@@ -10,6 +10,7 @@ Upload image by paste to [issue] text box, then add it at end of this file.
 
 | version    |   character   | support cards       | TRL<sup>[1](#1)</sup> | score |  race   | fans | note                                  |
 | ---------- | :-----------: | ------------------- | --------------------- | ----: | :-----: | ---: | ------------------------------------- |
+| [1.6.1-26] | ![大树快车-1] | ![1速1智2力1体1友-1]      | 5,2,4,0,              | 12091 |  23/26  | 321K | アオハル杯,SSR駿川たづな,afk,历代1位                             |
 | 1.6.0      | ![目白麦昆-1] | ![2速2力2体-1]      | 3,5,3,0,              | 10832 |  20/20  | 412K | afk,历代1位                             |
 | 1.6.0      | ![目白麦昆-1] | ![2速2力2体-1]      | 3,5,3,0,              | 10733 |  18/18  | 359K | afk,历代1位                             |
 | [1.5.0-39] | ![丸善斯基-1] | ![4速1智1友-1]      | 5,4,1,0,              | 11076 |  19/21  | 285K | afk,SSR駿川たづな                    |
@@ -121,3 +122,7 @@ Upload image by paste to [issue] text box, then add it at end of this file.
 
 [目白麦昆-1]: https://user-images.githubusercontent.com/21083014/131215894-4fe2afbe-3e83-40bd-bb7f-4d2671ccf0ce.png
 [2速2力2体-1]: https://user-images.githubusercontent.com/21083014/131215924-ca55ab89-1d74-4584-b95d-c951170bcc19.png
+
+[1.6.1-26]: https://github.com/NateScarlet/auto-derby/commit/bbe4a81967c52a8bdbe605462c147e46f49b450a
+[大树快车-1]: https://user-images.githubusercontent.com/21083014/132089927-02232deb-525e-4a0d-aa4f-91fc247fe229.png
+[1速1智2力1体1友-1]: https://user-images.githubusercontent.com/21083014/132089962-18f7e653-5700-4bbf-9007-afd7f71c4f5c.png
