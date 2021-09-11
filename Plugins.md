@@ -59,6 +59,10 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 最简单的打印 Hello world 插件实现。
 
+### less_op
+
+更少参加 OP/Pre-OP 的比赛，重复多次会增强效果。
+
 ### limited_sale_buy_everything
 
 限时商店购买所有可购买物品
@@ -74,7 +78,6 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 ### more_g1
 
 更倾向于 G1 比赛，重复多次会增强效果。
-
 
 ### no_event_prompt
 
@@ -95,9 +98,13 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 在比赛失败消耗闹钟继续比赛前暂停
 
+### SSR樫本理子
+
+将友人卡假设为 `樫本理子` 进行更精准的评分
+
 ### SSR駿川たづな
 
-将友人卡假设为绿帽进行更精准的评分
+将友人卡假设为 `駿川たづな` 进行更精准的评分
 
 ### umapyoi
 
