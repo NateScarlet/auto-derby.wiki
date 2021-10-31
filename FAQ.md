@@ -50,6 +50,16 @@ Win7 自带 Powershell 版本是 2 <sup>[1](#1)</sup>, 需要[手动更新](http
 
 [安装依赖](https://github.com/NateScarlet/auto-derby#%E5%AE%89%E8%A3%85%E4%BE%9D%E8%B5%96)
 
+## Could not build wheels for cryptography which use PEP 517 and cannot be installed directly
+
+cryptography 安装失败
+
+更新 pip
+
+`py -3.8 -m pip install --upgrade pip`
+
+见 [#203](https://github.com/NateScarlet/auto-derby/issues/203) [#211](https://github.com/NateScarlet/auto-derby/issues/211) [#194](https://github.com/NateScarlet/auto-derby/discussions/194)
+
 ## ValueError: ('find_by_race_details_image: no race match spec: xxx )
 
 见 [#102](https://github.com/NateScarlet/auto-derby/issues/102)
