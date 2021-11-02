@@ -27,6 +27,10 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 自动抓娃娃，实战曾经 3 次均命中
 
+### debug_window
+
+切换窗口之前额外在日志中记录当前窗口信息，用于检查是什么进程在抢前台窗口。
+
 ### example_custom_context
 
 自定义单人模式上下文示例，通过覆盖 `next_turn` 每回合执行自定义逻辑。
@@ -97,6 +101,12 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 ### pause_before_race_continue
 
 在比赛失败消耗闹钟继续比赛前暂停
+
+### pause_on_last_turn
+
+在 URA 决赛回合暂停，直接在这里关闭脚本可方便第二天直接完成日常任务。
+
+从第三年结束后再开始育成时此插件无效，因为第四年是通过计数来确定回合的。
 
 ### SSR樫本理子
 
