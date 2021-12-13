@@ -144,5 +144,9 @@ If you have a plugin to share you can add a link to it here.
  
 https://drive.google.com/file/d/1bue0yu8eeIDEHM0QTc1vnRm5hD6T5dUl/view?usp=sharing
 
+#### 历战——中长泛用赛程(配卡及种马选择参看[32战32胜东海帝皇 一套兼容绝大部分中长距离的历战种马赛程及养成心得](https://nga.178.com/read.php?tid=26684737))
+
+https://drive.google.com/file/d/1q1lH_8BJder1BsO3prRvaveJtGdXE7Q_/view?usp=sharing
+
 [plugins/]: https://github.com/NateScarlet/auto-derby/tree/master/plugins
 [plugin generator]: https://natescarlet.github.io/auto-derby-plugin-generator/
