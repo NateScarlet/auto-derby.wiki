@@ -42,6 +42,8 @@ Win7 自带 Powershell 版本是 2 <sup>[1](#1)</sup>, 需要[手动更新](http
 
 赛程通过使用 [插件] 实现，参考 example_custom_race_score 插件。
 
+[赛程插件生成器](https://natescarlet.github.io/auto-derby-plugin-generator/#/plugins/race)
+
 ## 如何更新版本
 
 [更新版本](https://github.com/NateScarlet/auto-derby#%E6%9B%B4%E6%96%B0%E7%89%88%E6%9C%AC)
