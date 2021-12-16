@@ -59,6 +59,12 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 使用 [插件生成器][plugin generator] 生成
 
+### example_oguri_cap
+
+完成小栗帽育成目标的插件示例。
+
+使用 [插件生成器][plugin generator] 生成
+
 ### hello_world
 
 最简单的打印 Hello world 插件实现。
@@ -107,6 +113,12 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 在 URA 决赛回合暂停，直接在这里关闭脚本可方便第二天直接完成日常任务。
 
 从第三年结束后再开始育成时此插件无效，因为第四年是通过计数来确定回合的。
+
+### race_campaign
+
+根据当前举办的活动调整赛程，达成活动要求后不会重复出战。
+
+活动数据在 [race_campaign.py](https://github.com/NateScarlet/auto-derby/blob/dev/plugins/race_campaign.py) 底部由人工更新，欢迎 PR 协助更新
 
 ### SSR樫本理子
 
