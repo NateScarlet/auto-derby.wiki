@@ -47,6 +47,12 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 自定义单人模式训练示例，通过覆盖 `score` 更改训练评分。
 
+### example_oguri_cap
+
+完成小栗帽育成目标的插件示例。
+
+使用 [插件生成器][plugin generator] 生成
+
 ### example_power_level5
 
 尽量把力量训练升到 5 级的插件示例。
@@ -59,11 +65,11 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 使用 [插件生成器][plugin generator] 生成
 
-### example_oguri_cap
+### example_tamamo_cross
 
-完成小栗帽育成目标的插件示例。
+完成玉藻十字育成目标的插件示例。
 
-使用 [插件生成器][plugin generator] 生成
+使用比赛结果记录来判断完成进度。
 
 ### hello_world
 
