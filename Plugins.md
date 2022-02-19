@@ -158,8 +158,13 @@ You can ask plugin implementation question in our [chat room](https://gitter.im/
 
 If you have a plugin to share you can add a link to it here.
 
-#### 不點失敗率高於20% 插件
+#### ~~不點失敗率高於20% 插件~~
+
+| :exclamation: 需要更新，当前会导致永远不休息只跑比赛   |
+|-----------------------------------------|
  
+如果想更新应该使用 Training.failure_rate 判断成功率而不是用体力来计算。因为默认实现下外出和休息也被看作训练来计算评分。
+
 https://drive.google.com/file/d/1bue0yu8eeIDEHM0QTc1vnRm5hD6T5dUl/view?usp=sharing
 
 #### 历战——中长泛用赛程(配卡及种马选择参看[32战32胜东海帝皇 一套兼容绝大部分中长距离的历战种马赛程及养成心得](https://nga.178.com/read.php?tid=26684737))
