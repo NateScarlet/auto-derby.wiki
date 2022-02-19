@@ -160,7 +160,7 @@ If you have a plugin to share you can add a link to it here.
 
 #### ~~不點失敗率高於20% 插件~~
 
-| :exclamation: 需要更新，当前会导致永远不休息只跑比赛   |
+| :exclamation: 需要更新，当前会导致永远不休息只跑比赛 [#241](https://github.com/NateScarlet/auto-derby/issues/241)   |
 |-----------------------------------------|
  
 如果想更新应该使用 Training.failure_rate 判断成功率而不是用体力来计算。因为默认实现下外出和休息也被看作训练来计算评分。
