@@ -10,6 +10,8 @@ Upload image by paste to [issue] text box, then add it at end of this file.
 
 | version    |   character   | support cards       | TRL<sup>[1](#1)</sup> | score |  race   | fans | note                                  |
 | ---------- | :-----------: | ------------------- | --------------------- | ----: | :-----: | ---: | ------------------------------------- |
+| 1.15.4 | ![神鹰-1] | ![2速2智1耐1友]      | 4,4,0,0,3              | 14748 |  31/33  | 703K | アオハル杯,樫本理子,自定义赛程,nige,跳过训练,自定义训练权重 
+|              
 | 1.8.0 | ![春乌拉拉-1] | ![3速2力1友-1]      | 4,2,4,              | 12477 |  14/15  | 155K | アオハル杯,SSR樫本理子,less_op,afk,历代1位                             |
 | 1.8.0 | ![春乌拉拉-1] | ![3速2力1友-1]      | 4,2,4,              | 11804 |  12/14  | 142K | アオハル杯,SSR樫本理子,less_op,afk,历代1位                             |
 | 1.7.7 | ![大树快车-1] | ![1速2智2力1友-1]      | 5,2,4,0,              | 12820 |  23/26  | 329K | アオハル杯,SSR駿川たづな,afk,历代1位                             |
@@ -133,3 +135,6 @@ Upload image by paste to [issue] text box, then add it at end of this file.
 
 [春乌拉拉-1]: https://user-images.githubusercontent.com/21083014/132962835-d2dbbd1a-e7c1-42e0-bb56-ebe352759136.png
 [3速2力1友-1]: https://user-images.githubusercontent.com/21083014/132962822-c5b2ee2e-9031-4d06-9f7c-b4f01d1cba61.png
+
+[神鹰-1]: https://user-images.githubusercontent.com/83790689/156675161-c1f23cee-3e6a-4a90-b9bd-4007c4d28681.png
+[2速2智1耐1友-1]: https://user-images.githubusercontent.com/83790689/156675171-89761284-be0c-4ec0-91c2-47e2aa5cf8b2.png
