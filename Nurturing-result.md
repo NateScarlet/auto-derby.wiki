@@ -135,5 +135,5 @@ Upload image by paste to [issue] text box, then add it at end of this file.
 [春乌拉拉-1]: https://user-images.githubusercontent.com/21083014/132962835-d2dbbd1a-e7c1-42e0-bb56-ebe352759136.png
 [3速2力1友-1]: https://user-images.githubusercontent.com/21083014/132962822-c5b2ee2e-9031-4d06-9f7c-b4f01d1cba61.png
 
-[神鹰-1]: https://user-images.githubusercontent.com/83790689/156675161-c1f23cee-3e6a-4a90-b9bd-4007c4d28681.png
-[2速2智1耐1友-1]: https://user-images.githubusercontent.com/83790689/156675171-89761284-be0c-4ec0-91c2-47e2aa5cf8b2.png
+[神鹰-1]: https://user-images.githubusercontent.com/83790689/156675171-89761284-be0c-4ec0-91c2-47e2aa5cf8b2.png
+[2速2智1耐1友-1]: https://user-images.githubusercontent.com/83790689/156675161-c1f23cee-3e6a-4a90-b9bd-4007c4d28681.png
