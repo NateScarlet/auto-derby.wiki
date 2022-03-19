@@ -21,11 +21,15 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 无人值守模式
 
-比赛前不暂停 + auto_crane + no_event_prompt + no_ocr_prompt
+比赛前不暂停 + auto_crane + no_event_prompt + no_ocr_prompt + no_item_prompt
 
 ### auto_crane
 
 自动抓娃娃，实战曾经 3 次均命中
+
+### debug_item_effect
+
+输出计算物品效果的详细日志，根据物品数量会在计算方案时产生指数级的输出
 
 ### debug_window
 
@@ -33,7 +37,15 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 ### example_custom_context
 
+自定义客户端的示例，通过覆盖 `auto_dery.config.client` 来更改使用的客户端。
+
+### example_custom_context
+
 自定义单人模式上下文示例，通过覆盖 `next_turn` 每回合执行自定义逻辑。
+
+### example_custom_item_score
+
+自定义物品评分的示例，内含备注介绍可覆盖的方法。
 
 ### example_custom_race_score
 
@@ -98,6 +110,13 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 ### no_event_prompt
 
 未见过的事件不请求人工处理自动选择第一项
+
+### no_item_prompt
+
+| :exclamation:  可能导致物品识别出错   |
+|-----------------------------------------|
+
+物品识别匹配度较低时不请求人工处理而是自动使用匹配度最高的物品
 
 ### no_ocr_prompt
 
