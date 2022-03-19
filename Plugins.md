@@ -19,6 +19,9 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 | :exclamation:  可能导致文本识别出错   |
 |-----------------------------------------|
 
+| :exclamation:  可能导致物品识别出错   |
+|-----------------------------------------|
+
 无人值守模式
 
 比赛前不暂停 + auto_crane + no_event_prompt + no_ocr_prompt + no_item_prompt
