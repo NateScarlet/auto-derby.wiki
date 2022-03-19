@@ -32,7 +32,7 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 ### debug_item_effect
 
-输出计算物品效果的详细日志，根据物品数量会在计算方案时产生指数级的输出
+输出计算物品效果时的详细日志，根据物品数量会在计算方案时产生指数级的输出
 
 ### debug_window
 
