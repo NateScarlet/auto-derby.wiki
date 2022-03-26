@@ -132,6 +132,8 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 在名次低于预测值时不重试比赛
 
+想要在比赛达不到名次就失败的剧本中不消耗闹钟，请用 `pause_before_race_continue`
+
 ### pause_before_command
 
 在执行每个命令之前暂停，可用于调试评分。
