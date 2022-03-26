@@ -128,6 +128,10 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 文本识别匹配度较低时不请求人工处理而是自动使用匹配度最高的字
 
+### no_race_retry
+
+在名次低于预测值时不重试比赛
+
 ### pause_before_command
 
 在执行每个命令之前暂停，可用于调试评分。
@@ -135,6 +139,8 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 ### pause_before_race_continue
 
 在比赛失败消耗闹钟继续比赛前暂停
+
+想要比赛不存在失败的剧本（巅峰杯）中不消耗闹钟，请用 `no_race_retry`
 
 ### pause_on_last_turn
 
