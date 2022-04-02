@@ -63,6 +63,10 @@ cryptography 安装失败
 
 见 [#203](https://github.com/NateScarlet/auto-derby/issues/203) [#211](https://github.com/NateScarlet/auto-derby/issues/211) [#194](https://github.com/NateScarlet/auto-derby/discussions/194)
 
+## 识别物品时报错 UnicodeDecodeError 
+
+更新 python 版本 见 [#280](https://github.com/NateScarlet/auto-derby/discussions/280)
+
 ## ValueError: ('find_by_race_details_image: no race match spec: xxx )
 
 见 [#102](https://github.com/NateScarlet/auto-derby/issues/102)
