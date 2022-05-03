@@ -86,6 +86,10 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 使用比赛结果记录来判断完成进度。
 
+### expose_web_log
+
+将网页日志暴露给内网，其他设备可以用同一地址查看日志
+
 ### hello_world
 
 最简单的打印 Hello world 插件实现。
