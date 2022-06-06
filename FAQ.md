@@ -19,6 +19,14 @@
 
 未取胜过的比赛需要人工处理 [#65](https://github.com/NateScarlet/auto-derby/issues/65)
 
+## 中文版识别出错
+
+因为是基于图片识别的，当前只支持 DMM 原版（如果想支持其他版本需要替换 auto_derby/templates 下的文件）。
+
+不兼容 umamusume-localify （也许不替换字体能用）## 
+
+[#16](https://github.com/NateScarlet/auto-derby/issues/16) [#313](https://github.com/NateScarlet/auto-derby/issues/313)
+
 ## Win7 启动器无法启动
 
 启动器需要 Powershell 版本 3 或以上。
