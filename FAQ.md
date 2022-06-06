@@ -21,7 +21,7 @@
 
 ## 中文版识别出错
 
-因为是基于图片识别的，当前只支持 DMM 原版（如果想支持其他版本需要替换 auto_derby/templates 下的文件）。
+因为是基于图片识别的，当前只支持 DMM 原版（如果想支持其他版本需要替换 auto_derby/templates 下的文件并更新所有涉及文字识别的功能）。
 
 不兼容 umamusume-localify （也许不替换字体能用）## 
 
