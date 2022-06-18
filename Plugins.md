@@ -90,6 +90,10 @@ Use [online plugin generator][plugin generator] to generate plugin for custom ra
 
 将网页日志暴露给内网，其他设备可以用同一地址查看日志
 
+### fast_fail
+
+快速育成失败来做任务 一直睡觉
+
 ### hello_world
 
 最简单的打印 Hello world 插件实现。
