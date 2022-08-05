@@ -8,6 +8,8 @@
 
 所有工作都要求用户人工切换至对应界面，脚本不负责进对应模式和育成/PVP比赛选卡。
 
+检查是否关闭所有可能影响渲染效果的显卡设置，开启显卡锐化会导致无法识别 [#339](https://github.com/NateScarlet/auto-derby/issues/339) [#342](https://github.com/NateScarlet/auto-derby/issues/342)
+
 ## 脚本停住了
 
 检查终端是否在等待用户操作，以下情况会请求人工处理：
