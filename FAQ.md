@@ -41,7 +41,7 @@ Win7 自带 Powershell 版本是 2 <sup>[1](#1)</sup>, 需要[手动更新](http
 
 ## 笔记本屏幕分辨率不够
 
-见 [#123](https://github.com/NateScarlet/auto-derby/discussions/123)
+见 [#123](https://github.com/NateScarlet/auto-derby/discussions/123) [#342](https://github.com/NateScarlet/auto-derby/issues/145) [#154](https://github.com/NateScarlet/auto-derby/issues/342)
 
 ## 如何自定义训练
 
